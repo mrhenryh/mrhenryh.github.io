@@ -295,9 +295,9 @@
     {
       "type": "Feature",
       "properties": {
-        "pdf_url": "../pdfs/georgia/paulding/eastgraves.voterguide.pdf",
-        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/eastgraves.html\\\" target=\\\"_blank\\\">Visit Website</a>",
-        "name": "East Graves Area"
+        "pdf_url": "../pdfs/georgia/paulding/eastgravesrd.voterguide.pdf",
+        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/eastgravesrd.html\\\" target=\\\"_blank\\\">Visit Website</a>",
+        "name": "East Graves Rd Area"
       },
       "geometry": {
         "type": "Polygon",
@@ -2187,9 +2187,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Cheatham Area",
-        "pdf_url": "../pdfs/georgia/paulding/cheatham.voterguide.pdf",
-        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/cheatham.html\\\" target=\\\"_blank\\\">Visit Website</a>"
+        "name": "Cheatham Rd Area",
+        "pdf_url": "../pdfs/georgia/paulding/cheathamrd.voterguide.pdf",
+        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/cheathamrd.html\\\" target=\\\"_blank\\\">Visit Website</a>"
       },
       "geometry": {
         "type": "Polygon",
@@ -2302,9 +2302,9 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "South Burnt Hickory Area",
-        "pdf_url": "../pdfs/georgia/paulding/southburnthickory.voterguide.pdf",
-        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/southburnthickory.html\\\" target=\\\"_blank\\\">Visit Website</a>"
+        "name": "South Burnt Hickory Rd Area",
+        "pdf_url": "../pdfs/georgia/paulding/southburnthickoryrd.voterguide.pdf",
+        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/southburnthickoryrd.html\\\" target=\\\"_blank\\\">Visit Website</a>"
       },
       "geometry": {
         "type": "Polygon",
@@ -47658,6 +47658,81 @@
                 -84.8054923,
                 33.9099129
               ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pdf_url": "../pdfs/georgia/paulding/halstonharrisbridge.voterguide.pdf",
+        "link_url": "<a href=\\\"https://mrhenryh.github.io/mypages/georgia/paulding/halstonharrisbridge.html\\\" target=\\\"_blank\\\">Visit Website</a>",
+        "name": "Halston Harris Bridge Area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.8097647,
+              33.9028276
+            ],
+            [
+              -84.8086436,
+              33.9023182
+            ],
+            [
+              -84.8075461,
+              33.9020244
+            ],
+            [
+              -84.8061772,
+              33.9018971
+            ],
+            [
+              -84.8050207,
+              33.901995
+            ],
+            [
+              -84.8043717,
+              33.9021028
+            ],
+            [
+              -84.8042064,
+              33.9017501
+            ],
+            [
+              -84.8048673,
+              33.9016032
+            ],
+            [
+              -84.8041238,
+              33.8994973
+            ],
+            [
+              -84.8060828,
+              33.8995855
+            ],
+            [
+              -84.8121014,
+              33.9017501
+            ],
+            [
+              -84.8114523,
+              33.9020832
+            ],
+            [
+              -84.8107914,
+              33.9024162
+            ],
+            [
+              -84.8101542,
+              33.9029647
+            ],
+            [
+              -84.8097647,
+              33.9028276
             ]
           ]
         ]
